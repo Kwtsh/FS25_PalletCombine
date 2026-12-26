@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<modDesc descVersion="117">
+<author>Kwtch</author>
+<version>1.0.0.0</version>
+<title>
+<en>Pallet Combine</en>
+<de>Paletten-Zusammenlegung</de>
+<fr>Regroupement Palettes</fr>
+</title>
+<description>
+<en><![CDATA[Pallet Combine combines the partial pallets in your pallet storage at half past each in-game hour, so you have fewer single pallets to take out one by one.
+
+What it does
+At half past every in-game hour (00:30, 01:30, 02:30 and so on), it moves the contents of partial pallets together. Each group is left with full pallets and at most one partial pallet. The total amount stays the same.
+
+Which pallets are combined
+Only pallets with the same pallet type, contents, owner and configuration. Big bags are included. Pallets added by other mods work if their capacity can be read from the pallet file. Full pallets, pallets with a fill level of zero and bales are not changed.
+
+Why at half past
+Production and distribution usually move goods on the hour. Waiting until half past lets that happen first, so the mod tidies up what is left. If something takes from a pallet later, the next run tidies it again.
+
+How to use it
+Enable the mod. There is nothing to place or set up. If a storage menu is open while pallets are combined, close it and open it again before taking pallets out.
+
+Support
+Report problems here and attach your log.txt:
+https://github.com/Kwtsh/FS25_PalletCombine]]></en>
+<de><![CDATA[Die Paletten-Zusammenlegung legt zu jeder halben Spielstunde die angebrochenen Paletten in deinem Palettenlager zusammen, damit du weniger einzelne Paletten nacheinander auslagern musst.
+
+Was der Mod macht
+In jeder Spielstunde wird zur halben Stunde (00:30, 01:30, 02:30 usw.) der Inhalt angebrochener Paletten zusammengelegt. Pro Gruppe bleiben volle Paletten und höchstens eine angebrochene Palette übrig. Die Gesamtmenge bleibt gleich.
+
+Welche Paletten zusammengelegt werden
+Nur Paletten mit gleichem Palettentyp, Inhalt, Besitzer und gleicher Konfiguration. Big Bags sind eingeschlossen. Paletten aus anderen Mods funktionieren, wenn ihre Kapazität aus der Palettendatei gelesen werden kann. Volle Paletten, Paletten mit Füllstand null und Ballen werden nicht verändert.
+
+Warum zur halben Stunde
+Produktionen und Verteilung bewegen Waren meist zur vollen Stunde. Der Mod wartet bis zur halben Stunde, damit das zuerst passiert, und räumt dann den Rest auf. Wird später etwas aus einer Palette entnommen, räumt der nächste Durchlauf wieder auf.
+
+Verwendung
+Aktiviere den Mod. Es muss nichts platziert oder eingestellt werden. Ist ein Lagermenü geöffnet, während Paletten zusammengelegt werden, schließe es und öffne es erneut, bevor du Paletten auslagerst.
+
+Support
+Melde Probleme hier und hänge deine log.txt an:
+https://github.com/Kwtsh/FS25_PalletCombine]]></de>
+<fr><![CDATA[Regroupement Palettes regroupe à la demie de chaque heure de jeu les palettes entamées de votre stockage, pour que vous ayez moins de palettes isolées à sortir une par une.
+
+Ce que fait le mod
+À la demie de chaque heure de jeu (00h30, 01h30, 02h30, etc.), il regroupe le contenu des palettes entamées. Chaque groupe ne garde que des palettes pleines et au maximum une palette entamée. La quantité totale reste la même.
+
+Quelles palettes sont regroupées
+Uniquement les palettes de même type, de même contenu, de même propriétaire et de même configuration. Les big bags sont inclus. Les palettes ajoutées par d'autres mods fonctionnent si leur capacité peut être lue dans le fichier de la palette. Les palettes pleines, les palettes au niveau zéro et les balles ne sont pas modifiées.
+
+Pourquoi à la demie
+Les productions et la distribution déplacent généralement les marchandises à l'heure pile. Le mod attend la demie pour les laisser passer en premier, puis range ce qui reste. Si quelque chose puise ensuite dans une palette, le passage suivant la range à nouveau.
+
+Utilisation
+Activez le mod. Il n'y a rien à placer ni à régler. Si un menu de stockage est ouvert pendant le regroupement, fermez-le et rouvrez-le avant de sortir des palettes.
+
+Assistance
+Signalez les problèmes ici en joignant votre log.txt :
+https://github.com/Kwtsh/FS25_PalletCombine]]></fr>
+</description>
+<iconFilename>icon_PalletCombine.dds</iconFilename>
+<multiplayer supported="true"/>
+<extraSourceFiles>
+<sourceFile filename="PalletCombine.lua"/>
+</extraSourceFiles>
+</modDesc>
